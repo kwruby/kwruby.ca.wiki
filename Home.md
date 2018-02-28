@@ -16,6 +16,7 @@ Description:
 ```
 4. Announce the meeting as soon as it is scheduled
 5. Forward the link to watcamp to be added to their calendar
+6. If there is an issue requesting this topic, add a comment with a the link to the event
 6. Re-announce the meeting Wednesday after the previous months meeting.
 7. Scheduled tweets in TweetDeck for around noon on the following days:
    * each Wednesday of the month
@@ -44,3 +45,4 @@ Description:
 2. Email a thank you to the presenter(s), and ask if they have any feedback
 3. Make sure the presenter(s) and their companies are linked from kwruby.ca
 4. Add future meeting topics mentioned to the issues list
+5. If there is an issue requesting this topic then close it.
