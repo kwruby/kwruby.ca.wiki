@@ -1,6 +1,6 @@
 This page should contain checklists necessary to organize a KWRuby event.
 
-# Checklist of organizing a meeting
+# Checklist for organizing a meeting
 
 1. Find a presenter
 2. Confirm the venue (default to ShopifyPlus office)
