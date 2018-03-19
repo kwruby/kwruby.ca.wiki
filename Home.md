@@ -13,6 +13,10 @@ Description:
   Describe the details of the presentation
 
   Bios of the presenter(s)
+
+  Everyone is invited to join in this event. The Shopify office is fully accessible and has a gender neutral facilities available on site. Should you require any additional accommodations, please let us know in advance.
+
+  By attending this event, you grant Shopify (and others on behalf of Shopify) the right to record, film, photograph, or capture your likeness in any media and to distribute, broadcast, use, or otherwise disseminate, in perpetuity, such media without any further approval from or any payment to you.
 ```
 4. Announce the meeting as soon as it is scheduled
 5. Forward the link to watcamp to be added to their calendar
