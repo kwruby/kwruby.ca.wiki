@@ -20,15 +20,15 @@ Description:
 
   By attending this event, you grant Shopify (and others on behalf of Shopify) the right to record, film, photograph, or capture your likeness in any media and to distribute, broadcast, use, or otherwise disseminate, in perpetuity, such media without any further approval from or any payment to you.
 ```
-4. Announce the meeting as soon as it is scheduled
+4. Announce the meeting as soon as it is scheduled, if it is the next meeting
 5. Forward the link to watcamp to be added to their calendar
 6. If there is an issue requesting this topic, add a comment with a the link to the event
-6. Re-announce the meeting Wednesday after the previous months meeting.
-7. Scheduled tweets in TweetDeck for around noon on the following days:
+6. Scheduled tweets in TweetDeck for around noon on the following days:
    * each Wednesday of the month
    * Friday before the meeting
    * Monday before the meeting
    * day of the meeting
+6. Announce the meeting on the Wednesday after the previous months meeting.
 8. On the Wednesday before the meeting cross post the event to the following sites:
    * reddit
    * linkedin
